@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/selenium-assessment/static/css/main.e6c13ad2.css",
+    "main.js": "/selenium-assessment/static/js/main.0b1d224c.js",
+    "static/js/453.b0c9ca60.chunk.js": "/selenium-assessment/static/js/453.b0c9ca60.chunk.js",
+    "index.html": "/selenium-assessment/index.html",
+    "main.e6c13ad2.css.map": "/selenium-assessment/static/css/main.e6c13ad2.css.map",
+    "main.0b1d224c.js.map": "/selenium-assessment/static/js/main.0b1d224c.js.map",
+    "453.b0c9ca60.chunk.js.map": "/selenium-assessment/static/js/453.b0c9ca60.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.0b1d224c.js"
+  ]
+}
