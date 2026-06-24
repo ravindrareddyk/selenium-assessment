@@ -1,6 +1,7 @@
-"homepage": "https://ravindrareddyk.github.io/selenium-assessment",
+
 
 {
+  "homepage": "https://ravindrareddyk.github.io/selenium-assessment",
   "name": "selenium-assessment",
   "version": "0.1.0",
   "private": true,
